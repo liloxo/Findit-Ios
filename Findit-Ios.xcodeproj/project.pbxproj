@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0489609E2EA288510024F288 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 0489609D2EA288510024F288 /* GoogleService-Info.plist */; };
+		048960A12EA28C300024F288 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 048960A02EA28C300024F288 /* FirebaseAuth */; };
+		048960A32EA28C300024F288 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 048960A22EA28C300024F288 /* FirebaseCore */; };
+		048960A52EA28C300024F288 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 048960A42EA28C300024F288 /* FirebaseFirestore */; };
+		048960A72EA28C300024F288 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 048960A62EA28C300024F288 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		048960442EA2148F0024F288 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +35,25 @@
 		048960362EA2148E0024F288 /* Findit-Ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Findit-Ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		048960432EA2148F0024F288 /* Findit-IosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Findit-IosTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		0489604D2EA2148F0024F288 /* Findit-IosUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Findit-IosUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0489609D2EA288510024F288 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		04FFE3422EA3E84F00E5897B /* Exceptions for "Findit-Ios" folder in "Findit-Ios" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 048960352EA2148E0024F288 /* Findit-Ios */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		048960382EA2148E0024F288 /* Findit-Ios */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				04FFE3422EA3E84F00E5897B /* Exceptions for "Findit-Ios" folder in "Findit-Ios" target */,
+			);
 			path = "Findit-Ios";
 			sourceTree = "<group>";
 		};
@@ -52,6 +74,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				048960A32EA28C300024F288 /* FirebaseCore in Frameworks */,
+				048960A72EA28C300024F288 /* FirebaseStorage in Frameworks */,
+				048960A12EA28C300024F288 /* FirebaseAuth in Frameworks */,
+				048960A52EA28C300024F288 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,6 +101,7 @@
 		0489602D2EA2148E0024F288 = {
 			isa = PBXGroup;
 			children = (
+				0489609D2EA288510024F288 /* GoogleService-Info.plist */,
 				048960382EA2148E0024F288 /* Findit-Ios */,
 				048960462EA2148F0024F288 /* Findit-IosTests */,
 				048960502EA2148F0024F288 /* Findit-IosUITests */,
@@ -112,6 +139,10 @@
 			);
 			name = "Findit-Ios";
 			packageProductDependencies = (
+				048960A02EA28C300024F288 /* FirebaseAuth */,
+				048960A22EA28C300024F288 /* FirebaseCore */,
+				048960A42EA28C300024F288 /* FirebaseFirestore */,
+				048960A62EA28C300024F288 /* FirebaseStorage */,
 			);
 			productName = "Findit-Ios";
 			productReference = 048960362EA2148E0024F288 /* Findit-Ios.app */;
@@ -195,6 +226,9 @@
 			);
 			mainGroup = 0489602D2EA2148E0024F288;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0489609F2EA28C300024F288 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 048960372EA2148E0024F288 /* Products */;
 			projectDirPath = "";
@@ -212,6 +246,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0489609E2EA288510024F288 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -388,18 +423,22 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Findit-Ios/Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = la;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -430,18 +469,22 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Findit-Ios/Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = la;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -605,6 +648,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0489609F2EA28C300024F288 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		048960A02EA28C300024F288 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0489609F2EA28C300024F288 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		048960A22EA28C300024F288 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0489609F2EA28C300024F288 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		048960A42EA28C300024F288 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0489609F2EA28C300024F288 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		048960A62EA28C300024F288 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0489609F2EA28C300024F288 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0489602E2EA2148E0024F288 /* Project object */;
 }
